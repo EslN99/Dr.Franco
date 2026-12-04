@@ -189,6 +189,14 @@ footer img{height:14px;width:auto;margin:0 auto 14px}
 html.js .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease);transition-delay:calc(var(--d,0)*80ms)}
 html.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html.js .rv{opacity:1;transform:none}}
+/* Imagens laterais de fundo */
+.side{position:absolute;z-index:-1;top:0;bottom:0;width:min(34vw,420px);pointer-events:none;overflow:hidden}
+.side.l{left:0;-webkit-mask-image:linear-gradient(90deg,#000 30%,transparent),linear-gradient(180deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 30%,transparent),linear-gradient(180deg,transparent,#000 15%,#000 85%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.side.r{right:0;-webkit-mask-image:linear-gradient(270deg,#000 30%,transparent),linear-gradient(180deg,transparent,#000 15%,#000 85%,transparent);mask-image:linear-gradient(270deg,#000 30%,transparent),linear-gradient(180deg,transparent,#000 15%,#000 85%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.side img{width:100%;height:100%;object-fit:cover;opacity:.45;filter:blur(2px) sepia(.25) saturate(.8);mix-blend-mode:multiply}
+.side.sm{top:18%;bottom:18%;width:min(24vw,300px)}
+.side.sm img{opacity:.35}
+@media(max-width:959px){.side{width:46vw}.side img{opacity:.28}.side.sm{display:none}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -229,6 +237,8 @@ html.js .rv.in{opacity:1;transform:none}
 </section>
 
 <section class="filo">
+  <div class="side l" aria-hidden="true"><img src="img/luz.webp" alt="" loading="lazy"></div>
+  <div class="side r sm" aria-hidden="true"><img src="img/arco.webp" alt="" loading="lazy"></div>
   <div class="wrap">
     <p class="kicker rv" style="justify-content:center">Abordagem</p>
     <p class="big rv" style="--d:1">Não é sobre mudar quem você é. É sobre <em>cuidar da pele</em> para envelhecer bem e com segurança.</p>
@@ -307,6 +317,7 @@ html.js .rv.in{opacity:1;transform:none}
 </section>
 
 <section class="faq" id="duvidas">
+  <div class="side l" aria-hidden="true"><img src="img/arco.webp" alt="" loading="lazy"></div>
   <div class="wrap">
     <div class="head">
       <p class="kicker rv">Dúvidas</p>
