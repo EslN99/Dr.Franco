@@ -220,6 +220,13 @@ html.js .rv.in{opacity:1;transform:none}
 .ebox .btn{background:var(--cream);color:var(--brown);margin-top:10px}
 .ebox .btn::before{background:#fff}
 @media(min-width:960px){.ebox{grid-template-columns:1fr 1fr;gap:70px;align-items:center}}
+.side.ph img{opacity:.22;filter:blur(3px) sepia(.2) saturate(.7);mix-blend-mode:luminosity;object-position:50% 20%}
+.dep .side.ph img{mix-blend-mode:multiply;opacity:.2}
+@media(max-width:959px){
+  .chip.c1{top:auto;bottom:20%;left:-6px}
+  .chip.c2{bottom:6%;right:-6px}
+  .side.ph{width:60vw}.side.ph img{opacity:.14}
+}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -276,6 +283,7 @@ html.js .rv.in{opacity:1;transform:none}
 </section>
 
 <section class="trat" id="tratamentos">
+  <div class="side l ph" aria-hidden="true"><img src="img/franco-sentado-1200.webp" alt="" loading="lazy"></div>
   <div class="bgimg" aria-hidden="true"><img src="img/silk.webp" alt=""></div>
   <div class="wrap">
     <div class="head">
@@ -347,6 +355,7 @@ html.js .rv.in{opacity:1;transform:none}
 </section>
 
 <section class="dep" id="depoimentos">
+  <div class="side r ph" aria-hidden="true"><img src="img/franco-hero-1200.webp" alt="" loading="lazy"></div>
   <div class="bgimg" aria-hidden="true"><img src="img/hands.webp" alt=""></div>
   <div class="wrap">
     <div class="head" style="text-align:center;justify-items:center">
@@ -367,6 +376,7 @@ html.js .rv.in{opacity:1;transform:none}
 </section>
 
 <section class="faq" id="duvidas">
+  <div class="side l ph" aria-hidden="true"><img src="img/franco-consultorio-1200.webp" alt="" loading="lazy"></div>
   <div class="wrap">
     <div class="head">
       <p class="kicker rv">Dúvidas</p>
