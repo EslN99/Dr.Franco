@@ -201,6 +201,25 @@ html.js .rv.in{opacity:1;transform:none}
 .side.sm{top:18%;bottom:18%;width:min(24vw,300px)}
 .side.sm img{opacity:.35}
 @media(max-width:959px){.side{width:46vw}.side img{opacity:.28}.side.sm{display:none}}
+.sobre .wrap.form{display:block;margin-top:64px}
+.fgrid{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.fgrid li{display:grid;gap:6px;padding:22px 24px;border-radius:22px;background:#fff;border:1px solid var(--line);transition:transform .5s var(--ease),background .5s,color .5s}
+.fgrid b{font:400 19px/1.25 var(--serif)}
+.fgrid span{font-size:13px;color:var(--soft);transition:color .5s}
+.fgrid li:hover{transform:translateY(-4px);background:var(--brown);color:var(--cream)}
+.fgrid li:hover span{color:#DCCFC3}
+@media(min-width:700px){.fgrid{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.fgrid{grid-template-columns:repeat(3,1fr)}}
+.esp{padding:0 0 clamp(80px,10vw,120px);background:var(--paper)}
+.ebox{background:var(--brown);color:var(--cream);border-radius:36px;padding:clamp(36px,6vw,70px);display:grid;gap:28px;position:relative;overflow:hidden}
+.ebox::after{content:"";position:absolute;width:420px;height:420px;border-radius:50%;right:-140px;top:-180px;background:radial-gradient(closest-side,rgba(235,207,198,.25),transparent);pointer-events:none}
+.ebox .kicker{color:#DCCFC3}
+.ebox h2{font-size:clamp(30px,4vw,44px)}
+.ebox p{color:#DCCFC3;margin:0 0 16px}
+.ebox strong{color:var(--cream)}
+.ebox .btn{background:var(--cream);color:var(--brown);margin-top:10px}
+.ebox .btn::before{background:#fff}
+@media(min-width:960px){.ebox{grid-template-columns:1fr 1fr;gap:70px;align-items:center}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -295,7 +314,34 @@ html.js .rv.in{opacity:1;transform:none}
       <p class="rv" style="--d:2;margin-top:22px">Dermatologista e cirurgião de Mohs. Na estética, trabalha com <strong>o básico que funciona</strong>: tratamentos com evidência, escolhidos para cada pele, sem procedimentos mirabolantes.</p>
       <p class="rv" style="--d:3">Quem cuida da sua estética é o mesmo médico que cuida da saúde da sua pele. Se algo precisar de atenção, você já está nas mãos certas.</p>
       <q class="rv" style="--d:4">Do anti-envelhecimento ao envelhecer de forma saudável.</q>
-      <ul class="cred rv" style="--d:5"><li>CRM-SP 191103 · RQE 102059</li><li>Mestre em Oncologia</li><li>Oncodermatologia, Einstein</li><li>Preceptor de residência</li></ul>
+      <ul class="cred rv" style="--d:5"><li>CRM-SP 191103 · RQE 102059</li><li>Preceptor de residência médica</li></ul>
+    </div>
+  </div>
+  <div class="wrap form">
+    <p class="kicker rv">Formação</p>
+    <ul class="fgrid">
+      <li class="rv" style="--d:0"><b>Fellowship em Cirurgia Micrográfica de Mohs</b><span>PUC-Campinas</span></li>
+      <li class="rv" style="--d:1"><b>Pós-graduação em Oncodermatologia</b><span>Hospital Israelita Albert Einstein</span></li>
+      <li class="rv" style="--d:2"><b>Mestrado em Oncologia</b><span>Hospital de Amor, Barretos</span></li>
+      <li class="rv" style="--d:0"><b>Capacitação em cirurgia dermatológica</b><span>Hospital de Amor, Barretos</span></li>
+      <li class="rv" style="--d:1"><b>Residência em Dermatologia</b><span>Santa Casa e Hospital de Amor, Barretos</span></li>
+      <li class="rv" style="--d:2"><b>Medicina</b><span>PUC-SP, Sorocaba</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="esp">
+  <div class="wrap">
+    <div class="ebox rv">
+      <div>
+        <p class="kicker">Especialidade</p>
+        <h2>Estética com o olhar de quem <em>trata a saúde da pele.</em></h2>
+      </div>
+      <div>
+        <p>Além da estética, o Dr. Franco é <strong>cirurgião de Mohs</strong>, técnica de referência para o tratamento do câncer de pele, com atuação em <strong>oncologia cutânea</strong>.</p>
+        <p>Isso significa um cuidado completo: quem avalia a sua pele para um tratamento estético também sabe reconhecer <strong>sinais que pedem atenção</strong>, como pintas e lesões suspeitas.</p>
+        <a class="btn" href="https://esln99.github.io/Dr.Franco/" target="_blank" rel="noopener">Conheça a cirurgia de Mohs <span class="arr">→</span></a>
+      </div>
     </div>
   </div>
 </section>
