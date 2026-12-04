@@ -117,6 +117,7 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
   <nav class="list" aria-label="Outros links">
     <a class="b rv" style="--d:5" data-link="site" href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.8 3 2.8 15 0 18M12 3c-2.8 3-2.8 15 0 18"/></svg></span><span class="t"><b>Site oficial</b><small>Tudo sobre a cirurgia de Mohs</small></span><span class="arr">→</span></a>
     <a class="b rv" style="--d:6" data-link="mohs" href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3.5"/></svg></span><span class="t"><b>O que é a cirurgia de Mohs</b><small>Entenda a técnica em minutos</small></span><span class="arr">→</span></a>
+    <a class="b rv" style="--d:6" data-link="estetica" href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8Z"/><path d="M18.5 15.5l.7 1.8 1.8.7-1.8.7-.7 1.8-.7-1.8-1.8-.7 1.8-.7Z"/></svg></span><span class="t"><b>Dermatologia estética</b><small>Tratamentos e tecnologias</small></span><span class="arr">→</span></a>
     <a class="b rv" style="--d:7" data-link="instagram" href="#"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor"/></svg></span><span class="t"><b>Instagram</b><small>Conteúdos sobre pele e prevenção</small></span><span class="arr">→</span></a>
     <a class="b rv" style="--d:8" data-link="medicos" href="#"><span class="ic"><svg viewBox="3 -1 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 3v5a4 4 0 0 0 8 0V3M12 12v3a4 4 0 0 0 8 0v-2"/><circle cx="20" cy="11" r="2"/></svg></span><span class="t"><b>Para médicos</b><small>Encaminhe um paciente</small></span><span class="arr">→</span></a>
   </nav>
@@ -168,6 +169,7 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
   const LINKS = {
     site: SITE + UTM,
     mohs: SITE + UTM + '#mohs',
+    estetica: SITE + 'estetica/' + UTM,
     instagram: 'https://www.instagram.com/dermatofrancodandrea/',
     medicos: 'https://wa.me/' + CIDADES.sjc.whats + '?text=' + encodeURIComponent('Olá, Dr. Franco! Sou médico(a) e gostaria de encaminhar um paciente para cirurgia de Mohs. (via Instagram)')
   };
