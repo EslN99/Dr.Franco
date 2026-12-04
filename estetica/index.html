@@ -227,6 +227,25 @@ html.js .rv.in{opacity:1;transform:none}
   .chip.c2{bottom:6%;right:-6px}
   .side.ph{width:60vw}.side.ph img{opacity:.14}
 }
+/* Instagram */
+.ig{background:var(--pink)}
+.ighead{display:grid;gap:26px;margin-bottom:38px}
+.igacc{display:flex;align-items:center;gap:14px;padding:12px;border-radius:999px;background:rgba(255,248,245,.85);text-decoration:none;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.igacc:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(53,34,26,.12)}
+.iga{width:50px;height:50px;border-radius:50%;background:var(--brown);display:grid;place-items:center;flex:none;box-shadow:0 0 0 2px var(--pink),0 0 0 3.5px var(--sand)}
+.iga img{width:19px}
+.igt{flex:1;display:grid;line-height:1.3}.igt b{font-weight:500;font-size:15px}.igt small{font-size:12px;color:var(--soft)}
+.igb{flex:none;background:var(--brown);color:var(--cream);font-size:11px;letter-spacing:.16em;text-transform:uppercase;padding:13px 20px;border-radius:999px}
+.iggrid{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.igp{position:relative;display:block;aspect-ratio:3/4;overflow:hidden;border-radius:20px;background:#E6D7CA;color:#F2EBE0;text-decoration:none}
+.igp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.igo{position:absolute;inset:0;display:flex;align-items:flex-end;padding:14px;background:linear-gradient(180deg,rgba(42,26,19,0) 60%,rgba(42,26,19,.4));transition:background .6s}
+.igi{position:absolute;top:10px;left:10px;width:30px;height:30px;display:grid;place-items:center;border-radius:50%;background:rgba(42,26,19,.35);backdrop-filter:blur(6px)}
+.igi svg{width:16px;height:16px}
+.igo small{font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:0;transform:translateY(6px);transition:opacity .5s,transform .5s var(--ease)}
+.igp:hover img{transform:scale(1.06)}.igp:hover .igo{background:linear-gradient(180deg,rgba(42,26,19,.1),rgba(42,26,19,.7))}.igp:hover small{opacity:.9;transform:none}
+@media(max-width:959px){.igi{width:24px;height:24px;top:6px;left:6px}.igi svg{width:12px;height:12px}.igp{border-radius:14px}.igo small{display:none}}
+@media(min-width:960px){.ighead{grid-template-columns:1fr auto;align-items:end;gap:60px}.igacc{min-width:380px}.iggrid{grid-template-columns:repeat(6,1fr);gap:12px}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -240,6 +259,7 @@ html.js .rv.in{opacity:1;transform:none}
       <li><a href="#sobre">Sobre</a></li>
       <li><a href="#depoimentos">Depoimentos</a></li>
       <li><a href="#duvidas">Dúvidas</a></li>
+      <li><a href="#instagram">Instagram</a></li>
     </ul>
     <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco.">Agendar</a>
   </div>
@@ -392,6 +412,30 @@ html.js .rv.in{opacity:1;transform:none}
       <details class="rv"><summary>Onde os tratamentos são feitos?<i aria-hidden="true"></i></summary><p>As tecnologias ficam em <strong>São José dos Campos</strong>. Em São Paulo, consulte a disponibilidade com a nossa equipe.</p></details>
       <details class="rv"><summary>Posso tratar uma cicatriz de cirurgia?<i aria-hidden="true"></i></summary><p>Sim. Há protocolos com laser, toxina botulínica e microagulhamento para refinar cicatrizes, inclusive após cirurgias de pele.</p></details>
     </div>
+  </div>
+</section>
+
+<section class="ig" id="instagram">
+  <div class="wrap">
+    <div class="ighead">
+      <div>
+        <p class="kicker rv">Instagram</p>
+        <h2 class="rv" style="--d:1">Cuidado com a pele, <em>no dia a dia.</em></h2>
+      </div>
+      <a class="igacc rv" style="--d:2" href="https://www.instagram.com/dermatofrancodandrea/" target="_blank" rel="noopener">
+        <span class="iga"><img src="img/icone-cream.png" alt="" width="20" height="22"></span>
+        <span class="igt"><b>@dermatofrancodandrea</b><small>Estética e saúde da pele</small></span>
+        <span class="igb">Seguir</span>
+      </a>
+    </div>
+    <ul class="iggrid">
+      <li class="rv" style="--d:0"><a class="igp" href="https://www.instagram.com/dermatofrancodandrea/p/DdrKPBskb4Q/" target="_blank" rel="noopener" aria-label="Nefertiti e o contorno facial (abre no Instagram)"><img src="img/ig-nefertiti.webp" alt="Nefertiti e o contorno facial" loading="lazy"><span class="igo"><span class="igi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><small>Ver no Instagram</small></span></a></li>
+      <li class="rv" style="--d:1"><a class="igp" href="https://www.instagram.com/dermatofrancodandrea/reel/DeSNhhuDEeq/" target="_blank" rel="noopener" aria-label="Botox dura menos em quem treina? (abre no Instagram)"><img src="img/ig-botox.webp" alt="Botox dura menos em quem treina?" loading="lazy"><span class="igo"><span class="igi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><small>Ver no Instagram</small></span></a></li>
+      <li class="rv" style="--d:2"><a class="igp" href="https://www.instagram.com/dermatofrancodandrea/reel/Dba9nQwD1-T/" target="_blank" rel="noopener" aria-label="Toxina botulínica na rotina (abre no Instagram)"><img src="img/ig-toxina.webp" alt="Toxina botulínica na rotina" loading="lazy"><span class="igo"><span class="igi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><small>Ver no Instagram</small></span></a></li>
+      <li class="rv" style="--d:0"><a class="igp" href="https://www.instagram.com/dermatofrancodandrea/reel/DcbVg5gmE21/" target="_blank" rel="noopener" aria-label="Laser de CO2 (abre no Instagram)"><img src="img/ig-co2.webp" alt="Laser de CO2" loading="lazy"><span class="igo"><span class="igi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><small>Ver no Instagram</small></span></a></li>
+      <li class="rv" style="--d:1"><a class="igp" href="https://www.instagram.com/dermatofrancodandrea/reel/DadKjElkZjH/" target="_blank" rel="noopener" aria-label="Inverno: momento de renovar a pele (abre no Instagram)"><img src="img/ig-inverno.webp" alt="Inverno: momento de renovar a pele" loading="lazy"><span class="igo"><span class="igi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><small>Ver no Instagram</small></span></a></li>
+      <li class="rv" style="--d:2"><a class="igp" href="https://www.instagram.com/dermatofrancodandrea/reel/DdmAssujdxW/" target="_blank" rel="noopener" aria-label="Runner's face (abre no Instagram)"><img src="img/ig-runface.webp" alt="Runner's face" loading="lazy"><span class="igo"><span class="igi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".9" fill="currentColor" stroke="none"/></svg></span><small>Ver no Instagram</small></span></a></li>
+    </ul>
   </div>
 </section>
 
