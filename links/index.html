@@ -96,6 +96,19 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
 .sl h3,.sl small{text-shadow:0 1px 10px rgba(42,26,19,.6)}
 .ttrack li::after{background:linear-gradient(180deg,rgba(42,26,19,0) 35%,rgba(42,26,19,.45) 62%,rgba(42,26,19,.82))}
 .ttrack b{text-shadow:0 1px 10px rgba(42,26,19,.6)}
+.pod{display:flex;align-items:center;gap:14px;padding:10px 16px 10px 10px;border:1px solid var(--line);border-radius:10px;background:rgba(255,248,245,.85);color:var(--brown);text-decoration:none;max-width:460px;transition:transform .5s cubic-bezier(.2,.7,.1,1),box-shadow .5s,border-color .5s}
+.pod:hover,.pod:focus-visible{transform:translateY(-2px);box-shadow:0 14px 30px rgba(53,34,26,.12);border-color:rgba(53,34,26,.3)}
+.pod-th{position:relative;flex:none;width:108px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#2a1a13}
+.pod-th img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.pod:hover .pod-th img{transform:scale(1.08)}
+.pod-th i{position:absolute;inset:0;margin:auto;width:28px;height:28px;border-radius:50%;background:rgba(255,248,245,.92);color:#35221A;display:grid;place-items:center}
+.pod-th i svg{width:13px;height:13px;margin-left:2px}
+.pod-tx{flex:1;display:grid;gap:4px;line-height:1.25;text-align:left}
+.pod-tx small{display:flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.pod-tx small img{width:22px;height:22px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 1.5px #C9B29B}
+.pod-tx b{font:400 16px/1.2 "Times New Roman",Tinos,serif}
+.pod-ar{flex:none;transition:transform .4s}.pod:hover .pod-ar{transform:translateX(4px)}
+.pod{width:100%;max-width:none}
 </style>
 </head>
 <body>
@@ -122,6 +135,12 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
     <a class="b rv" style="--d:8" data-link="medicos" href="#"><span class="ic"><svg viewBox="3 -1 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 3v5a4 4 0 0 0 8 0V3M12 12v3a4 4 0 0 0 8 0v-2"/><circle cx="20" cy="11" r="2"/></svg></span><span class="t"><b>Para médicos</b><small>Encaminhe um paciente</small></span><span class="arr">→</span></a>
   </nav>
 
+  <p class="lbl rv" style="--d:8">Podcast</p>
+  <div class="rv" style="--d:8;width:100%;margin-bottom:8px"><a class="pod" href="https://youtu.be/C2QNF3bxRY8" target="_blank" rel="noopener" aria-label="Assistir ao podcast sobre oncodermatologia no YouTube">
+  <span class="pod-th"><img src="img/podcast-thumb.webp" alt="" width="480" height="270" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></i></span>
+  <span class="pod-tx"><small><img src="img/franco-avatar.webp" alt="" width="22" height="22">Podcast · Invoga</small><b>Oncodermatologia com o Dr. Franco</b></span>
+  <span class="pod-ar" aria-hidden="true">→</span>
+</a></div>
   <p class="lbl rv" style="--d:8">Mais de 80 avaliações</p>
   <div class="dep rv" style="--d:8" aria-label="Depoimentos de pacientes">
     <ul class="dtrack" id="dtrack">
