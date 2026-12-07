@@ -521,6 +521,15 @@ details.card p{margin-top:16px!important}
 .art .pod-th{background:#fff}.art .pod-th img{object-position:top}
 .pod-tx b{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 @media(min-width:960px){.pgrid{grid-template-columns:repeat(3,1fr)}}
+.medcta{display:flex;flex-wrap:wrap;gap:12px}
+.btn.ghostd{background:transparent;color:var(--cream);border:1px solid rgba(242,235,224,.45)}
+.btn.ghostd:hover{background:rgba(242,235,224,.1);border-color:var(--cream)}
+.medmail{margin-top:18px;font-size:13px;color:#DCCFC3}.medmail a{color:var(--cream);text-underline-offset:3px}
+.howtop{display:grid;gap:36px;margin-bottom:56px}.howtop .head{margin-bottom:0}
+.howph{margin:0;position:relative;border-radius:999px 999px 6px 6px;overflow:hidden;aspect-ratio:4/4.4;max-width:440px;width:100%;justify-self:center;background:#E6D7CA}
+.howph img{width:100%;height:100%;object-fit:cover;object-position:55% 35%}
+.howph figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 18px;font-size:12.5px;color:#F2EBE0;background:linear-gradient(180deg,transparent,rgba(42,26,19,.75))}
+@media(min-width:960px){.howtop{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:80px;align-items:center}.howph{justify-self:end}}
 </style>
 </head>
 <body>
@@ -654,10 +663,13 @@ details.card p{margin-top:16px!important}
 <section class="band t-cream lay l2" id="como-funciona">
   <div class="bgl l lt" aria-hidden="true"><img data-par=".1" src="img/camada-5.webp" alt="" loading="lazy" decoding="async"></div>
   <div class="wrap">
+    <div class="howtop">
     <div class="head">
       <p class="kicker rv">Passo a passo</p>
       <h2 class="rv" style="--d:1">Como funciona a <em>cirurgia de Mohs</em></h2>
       <p class="rv" style="--d:2">A cirurgia pode ser feita em consultório, em ambiente de cirurgia ambulatorial ou em centro cirúrgico. A anestesia é <strong>local, com ou sem sedação</strong>, conforme o paciente e o caso, sempre priorizando <strong>conforto e segurança</strong>. Com anestesia local, você fica acordado e aguarda entre as etapas.</p>
+    </div>
+      <figure class="howph rv" style="--d:2"><img src="img/franco-laminas-720.webp" srcset="img/franco-laminas-720.webp 720w, img/franco-laminas-1200.webp 1200w" sizes="(min-width:960px) 34vw, 92vw" alt="Dr. Franco D'Andrea processando as lâminas da cirurgia de Mohs" width="720" height="960" loading="lazy" decoding="async"><figcaption>O próprio Dr. Franco processa e analisa as lâminas.</figcaption></figure>
     </div>
     <ol class="steps" id="steps">
       <li class="rv"><div><h3>Retirada da primeira camada</h3><p>O tumor é delimitado e removido com uma <strong>fina camada</strong> de pele, preservando o tecido saudável.</p></div></li>
@@ -732,7 +744,7 @@ details.card p{margin-top:16px!important}
     </div>
     <div class="abody">
       <div class="phw">
-        <div class="ph rv"><img data-par=".08" src="img/franco-fotona-720.webp" srcset="img/franco-fotona-720.webp 720w, img/franco-fotona-1200.webp 1200w" sizes="(min-width:960px) 40vw, 92vw" alt="Dr. Franco D'Andrea, dermatologista e cirurgião de Mohs" width="720" height="961" decoding="async" fetchpriority="low"></div>
+        <div class="ph rv"><img data-par=".08" src="img/franco-cirurgia-720.webp" srcset="img/franco-cirurgia-720.webp 720w, img/franco-cirurgia-1200.webp 1200w" sizes="(min-width:960px) 40vw, 92vw" alt="Dr. Franco D'Andrea durante cirurgia dermatológica" width="720" height="960" decoding="async" fetchpriority="low" style="object-position:30% 30%"></div>
         <div class="mark rv" style="--d:3"><img src="img/icone-cream.png" alt="" width="30" height="33"></div>
       </div>
       <div class="story">
@@ -815,13 +827,17 @@ details.card p{margin-top:16px!important}
 <section class="band t-brown lay" id="encaminhamento">
   <div class="bgl l dk" aria-hidden="true"><img data-par=".1" src="img/camada-1.webp" alt="" loading="lazy" decoding="async"></div>
   <div class="wrap docs">
-    <div class="ph rv"><img data-par=".06" src="img/franco-consultorio-720.webp" alt="Dr. Franco D'Andrea em seu consultório" width="720" height="1080" decoding="async" fetchpriority="low"></div>
+    <div class="ph rv"><img data-par=".06" src="img/franco-equipe-720.webp" srcset="img/franco-equipe-720.webp 720w, img/franco-equipe-1200.webp 1200w" sizes="(min-width:960px) 40vw, 92vw" alt="Dr. Franco D'Andrea operando em equipe no centro cirúrgico" width="720" height="720" decoding="async" fetchpriority="low" style="object-position:62% 40%"></div>
     <div>
       <p class="kicker rv">Para colegas médicos</p>
       <h2 class="rv" style="--d:1">Encaminhe seu paciente para <em>cirurgia de Mohs.</em></h2>
       <p class="rv" style="--d:2;margin-top:22px;color:var(--soft)"><strong>Margens livres</strong> em tumores de difícil controle, menos tecido retirado e reconstrução em conjunto com a sua especialidade quando necessário.</p>
       <ul class="who rv" style="--d:3"><li>Dermatologia</li><li>Oftalmologia</li><li>Geriatria</li><li>Cabeça e pescoço</li><li>Cirurgia plástica</li><li>Medicina de família</li><li>Urologia</li><li>Ginecologia</li><li>Oncologia</li></ul>
-      <a class="btn rv" id="medWa" style="--d:4" href="#" target="_blank" rel="noopener">Falar com o Dr. Franco <span class="arr">→</span></a>
+      <div class="medcta rv" style="--d:4">
+        <a class="btn" id="medWa" href="#" target="_blank" rel="noopener">Falar pelo WhatsApp <span class="arr">→</span></a>
+        <a class="btn ghostd" href="mailto:franco.patriani@gmail.com?subject=Encaminhamento%20para%20cirurgia%20de%20Mohs&body=Ol%C3%A1%2C%20Dr.%20Franco%21%0A%0AGostaria%20de%20encaminhar%20um%20paciente%20para%20avalia%C3%A7%C3%A3o%20de%20cirurgia%20de%20Mohs.%0A%0AM%C3%A9dico%28a%29%20solicitante%3A%0AEspecialidade%3A%0ACRM%3A%0ATelefone%20para%20contato%3A%0A%0APaciente%20%28iniciais%20e%20idade%29%3A%0ACidade%20de%20prefer%C3%AAncia%20para%20atendimento%3A%0A%0ADescri%C3%A7%C3%A3o%20do%20caso%20%28localiza%C3%A7%C3%A3o%2C%20tamanho%2C%20tempo%20de%20evolu%C3%A7%C3%A3o%29%3A%0A%0ADiagn%C3%B3stico%20ou%20laudo%20de%20bi%C3%B3psia%3A%0A%0AAnexos%3A%20fotos%20da%20les%C3%A3o%20e%20laudo%2C%20se%20houver.%0A">Enviar caso por e-mail <span class="arr">→</span></a>
+      </div>
+      <p class="medmail rv" style="--d:5">Ou escreva para <a href="mailto:franco.patriani@gmail.com">franco.patriani@gmail.com</a>. Anexe fotos da lesão e o laudo, se houver.</p>
     </div>
   </div>
 </section>
