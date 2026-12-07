@@ -261,7 +261,7 @@ html.js .rv.in{opacity:1;transform:none}
       <li><a href="#duvidas">Dúvidas</a></li>
       <li><a href="#instagram">Instagram</a></li>
     </ul>
-    <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco.">Agendar</a>
+    <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco D'Andrea em {cidade}. Poderiam me informar a disponibilidade de horários, por favor?">Agendar</a>
   </div>
 </header>
 
@@ -274,7 +274,7 @@ html.js .rv.in{opacity:1;transform:none}
       <h1 class="rv" style="--d:1">Cuidar da sua pele, <em>com naturalidade.</em></h1>
       <p class="lead rv" style="--d:2">Tratamentos estéticos feitos por <strong>dermatologista</strong>, com base em <strong>evidência</strong> e cuidado contínuo. Sem exageros, sem modismos: a sua pele, mais saudável e com a sua cara.</p>
       <div class="ctas rv" style="--d:3">
-        <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco.">Agendar avaliação <span class="arr">→</span></a>
+        <a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco D'Andrea em {cidade}. Poderiam me informar a disponibilidade de horários, por favor?">Agendar avaliação <span class="arr">→</span></a>
         <a class="btn ghost" href="#tratamentos">Ver tratamentos</a>
       </div>
     </div>
@@ -445,7 +445,7 @@ html.js .rv.in{opacity:1;transform:none}
     <p class="kicker rv">Avaliação estética</p>
     <h2 class="rv" style="--d:1">Sua pele merece um <em>cuidado sob medida.</em></h2>
     <p class="rv" style="--d:2">Agende uma avaliação e descubra o plano ideal para a sua pele, com naturalidade e segurança.</p>
-    <a class="btn wa rv" style="--d:3" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco.">Agendar pelo WhatsApp <span class="arr">→</span></a>
+    <a class="btn wa rv" style="--d:3" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco D'Andrea em {cidade}. Poderiam me informar a disponibilidade de horários, por favor?">Agendar pelo WhatsApp <span class="arr">→</span></a>
   </div>
 </section>
 </main>
@@ -455,7 +455,7 @@ html.js .rv.in{opacity:1;transform:none}
   Dr. Franco Patriani D'Andrea, MSc · Dermatologista · CRM-SP 191103 · RQE 102059
 </footer>
 
-<div class="mbar" id="mbar"><a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco.">Agendar avaliação <span class="arr">→</span></a></div>
+<div class="mbar" id="mbar"><a class="btn wa" href="#" data-msg="Olá! Gostaria de agendar uma avaliação estética com o Dr. Franco D'Andrea em {cidade}. Poderiam me informar a disponibilidade de horários, por favor?">Agendar avaliação <span class="arr">→</span></a></div>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt" aria-hidden="true">
   <div class="box">
@@ -470,8 +470,8 @@ html.js .rv.in{opacity:1;transform:none}
 {
   /* EDITAR AQUI: WhatsApp de cada unidade (DDI + DDD + número) */
   const CIDADES = {
-    sjc: { nome: 'São José dos Campos', whats: '5512900000001', info: 'Todas as tecnologias' },
-    sp:  { nome: 'São Paulo', whats: '5511900000002', info: 'Bela Vista' }
+    sjc: { nome: 'São José dos Campos', whats: '5512982790887', info: 'Todas as tecnologias' },
+    sp:  { nome: 'São Paulo', whats: '5511953497118', info: 'Bela Vista' }
   };
   const $ = id => document.getElementById(id);
   const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
@@ -493,12 +493,12 @@ html.js .rv.in{opacity:1;transform:none}
 
   /* Popup de cidade */
   const modal = $('modal'), mopts = $('mopts'); let last = null;
-  const wa = (c, m) => 'https://wa.me/' + CIDADES[c].whats + '?text=' + encodeURIComponent(m);
+  const wa = (c, m) => 'https://wa.me/' + CIDADES[c].whats + '?text=' + encodeURIComponent(m.replace('{cidade}', CIDADES[c].nome));
   const close = () => { modal.classList.remove('open'); modal.setAttribute('aria-hidden','true'); document.body.style.overflow=''; last && last.focus(); };
   const open = (msg, from) => {
     last = from; mopts.innerHTML = '';
     Object.keys(CIDADES).forEach(c => {
-      const a = document.createElement('a'); a.href = wa(c, msg + ' (' + CIDADES[c].nome + ')'); a.target = '_blank'; a.rel = 'noopener';
+      const a = document.createElement('a'); a.href = wa(c, msg); a.target = '_blank'; a.rel = 'noopener';
       a.innerHTML = '<span><b>' + CIDADES[c].nome + '</b><small>' + CIDADES[c].info + '</small></span><span aria-hidden="true">→</span>';
       a.addEventListener('click', () => setTimeout(close, 150)); mopts.appendChild(a);
     });

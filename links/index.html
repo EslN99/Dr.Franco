@@ -178,9 +178,9 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
 {
   /* EDITAR AQUI: WhatsApp de cada secretária (DDI + DDD + número, só dígitos) */
   const CIDADES = {
-    sjc: { whats: '5512900000001', msg: 'Olá! Vim pelo Instagram e gostaria de agendar uma consulta com o Dr. Franco em São José dos Campos. (via Instagram)' },
-    sp:  { whats: '5511900000002', msg: 'Olá! Vim pelo Instagram e gostaria de agendar uma consulta com o Dr. Franco em São Paulo. (via Instagram)' },
-    rp:  { whats: '5517900000003', msg: 'Olá! Vim pelo Instagram e gostaria de agendar uma consulta com o Dr. Franco em São José do Rio Preto. (via Instagram)' }
+    sjc: { whats: '5512982790887', msg: 'Olá! Gostaria de agendar uma consulta com o Dr. Franco D\'Andrea em São José dos Campos. Poderiam me informar a disponibilidade de horários, por favor? (via Instagram)' },
+    sp:  { whats: '5511953497118', msg: 'Olá! Gostaria de agendar uma consulta com o Dr. Franco D\'Andrea em São Paulo. Poderiam me informar a disponibilidade de horários, por favor? (via Instagram)' },
+    rp:  { whats: '5515991094091', msg: 'Olá! Gostaria de agendar uma consulta com o Dr. Franco D\'Andrea em São José do Rio Preto. Poderiam me informar a disponibilidade de horários, por favor? (via Instagram)' }
   };
   /* EDITAR AQUI: demais links */
   const SITE = 'https://esln99.github.io/Dr.Franco/';
@@ -190,7 +190,7 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
     mohs: SITE + UTM + '#mohs',
     estetica: SITE + 'estetica/' + UTM,
     instagram: 'https://www.instagram.com/dermatofrancodandrea/',
-    medicos: 'https://wa.me/' + CIDADES.sjc.whats + '?text=' + encodeURIComponent('Olá, Dr. Franco! Sou médico(a) e gostaria de encaminhar um paciente para cirurgia de Mohs. (via Instagram)')
+    medicos: 'https://wa.me/5515991094091?text=' + encodeURIComponent('Olá, Dr. Franco! Sou médico(a) e gostaria de encaminhar um paciente para avaliação de cirurgia de Mohs. Poderia me orientar sobre o encaminhamento, por favor? (via Instagram)')
   };
   const ext = a => { a.target = '_blank'; a.rel = 'noopener'; };
   document.querySelectorAll('[data-city]').forEach(a => {
