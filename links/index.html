@@ -109,6 +109,14 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
 .pod-tx b{font:400 16px/1.2 "Times New Roman",Tinos,serif}
 .pod-ar{flex:none;transition:transform .4s}.pod:hover .pod-ar{transform:translateX(4px)}
 .pod{width:100%;max-width:none}
+
+.ptrack{list-style:none;margin:0;padding:2px 0 6px;display:flex;gap:10px;overflow-x:auto;scrollbar-width:none;cursor:grab;touch-action:pan-x pan-y;-webkit-mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.ptrack::-webkit-scrollbar{display:none}.ptrack.drag{cursor:grabbing;user-select:none}
+.ptrack li{flex:0 0 88%}.ptrack .pod{height:100%;-webkit-user-drag:none}.ptrack img{-webkit-user-drag:none}
+.ptrack.ig li{flex:0 0 42%}
+.igc{display:block;position:relative;aspect-ratio:4/5;overflow:hidden;border-radius:6px;background:#E6D7CA;border:1px solid var(--line)}
+.igc img{width:100%;height:100%;object-fit:cover;transition:transform .8s}
+.igc:hover img{transform:scale(1.05)}
 </style>
 </head>
 <body>
@@ -135,12 +143,32 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
     <a class="b rv" style="--d:8" data-link="medicos" href="#"><span class="ic"><svg viewBox="3 -1 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M8 3v5a4 4 0 0 0 8 0V3M12 12v3a4 4 0 0 0 8 0v-2"/><circle cx="20" cy="11" r="2"/></svg></span><span class="t"><b>Para médicos</b><small>Encaminhe um paciente</small></span><span class="arr">→</span></a>
   </nav>
 
-  <p class="lbl rv" style="--d:8">Podcast</p>
-  <div class="rv" style="--d:8;width:100%;margin-bottom:8px"><a class="pod" href="https://youtu.be/C2QNF3bxRY8" target="_blank" rel="noopener" aria-label="Assistir ao podcast sobre oncodermatologia no YouTube">
-  <span class="pod-th"><img src="img/podcast-thumb.webp" alt="" width="480" height="270" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></i></span>
-  <span class="pod-tx"><small><img src="img/franco-avatar.webp" alt="" width="22" height="22">Podcast · Invoga</small><b>Oncodermatologia com o Dr. Franco</b></span>
-  <span class="pod-ar" aria-hidden="true">→</span>
-</a></div>
+  <p class="lbl rv" style="--d:8">Podcasts</p>
+  <div class="dep rv" style="--d:8" aria-label="Podcasts com o Dr. Franco">
+    <ul class="ptrack" id="ptrack">
+      <li><a class="pod" href="https://www.youtube.com/watch?v=hLcJ6VW9w9c" target="_blank" rel="noopener" aria-label="Assistir ao episódio no YouTube: Seus hábitos refletem na sua pele">
+        <span class="pod-th"><img src="https://i.ytimg.com/vi/hLcJ6VW9w9c/hqdefault.jpg" alt="" width="480" height="270" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></i></span>
+        <span class="pod-tx"><small><img src="img/franco-avatar.webp" alt="" width="22" height="22">Podcast · Episódio novo</small><b>Seus hábitos refletem na sua pele</b></span>
+        <span class="pod-ar" aria-hidden="true">→</span>
+      </a></li>
+      <li><a class="pod" href="https://youtu.be/C2QNF3bxRY8" target="_blank" rel="noopener" aria-label="Assistir ao podcast sobre oncodermatologia no YouTube">
+        <span class="pod-th"><img src="img/podcast-thumb.webp" alt="" width="480" height="270" loading="lazy"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></i></span>
+        <span class="pod-tx"><small><img src="img/franco-avatar.webp" alt="" width="22" height="22">Podcast · Invoga</small><b>Oncodermatologia com o Dr. Franco</b></span>
+        <span class="pod-ar" aria-hidden="true">→</span>
+      </a></li>
+    </ul>
+  </div>
+  <p class="lbl rv" style="--d:8">Publicações</p>
+  <div class="dep rv" style="--d:8" aria-label="Publicações no Instagram">
+    <ul class="ptrack ig" id="itrack">
+      <li><a class="igc" href="https://www.instagram.com/p/DfkaRcMITfl/" target="_blank" rel="noopener" aria-label="Vídeo: câncer de pele (abre no Instagram)"><img src="img/ig-1.webp" alt="" loading="lazy" draggable="false"></a></li>
+      <li><a class="igc" href="https://www.instagram.com/p/DWgm9ixD6Cw/" target="_blank" rel="noopener" aria-label="Como acontece uma consulta comigo (abre no Instagram)"><img src="img/ig-2.webp" alt="" loading="lazy" draggable="false"></a></li>
+      <li><a class="igc" href="https://www.instagram.com/p/DfSJ2LvgbcN/" target="_blank" rel="noopener" aria-label="Câncer de pele: as regiões de maior risco no corpo (abre no Instagram)"><img src="img/ig-3.webp" alt="" loading="lazy" draggable="false"></a></li>
+      <li><a class="igc" href="https://www.instagram.com/p/De9jnhEjyW7/" target="_blank" rel="noopener" aria-label="O principal desafio da Cirurgia Micrográfica de Mohs (abre no Instagram)"><img src="img/ig-4.webp" alt="" loading="lazy" draggable="false"></a></li>
+      <li><a class="igc" href="https://www.instagram.com/p/DeDezbTlALp/" target="_blank" rel="noopener" aria-label="Dr. Franco no Colégio Brasileiro de Cirurgia Micrográfica de Mohs (abre no Instagram)"><img src="img/ig-5.webp" alt="" loading="lazy" draggable="false"></a></li>
+      <li><a class="igc" href="https://www.instagram.com/p/DdrKPBskb4Q/" target="_blank" rel="noopener" aria-label="Nefertiti: a inspiração por trás de um contorno da estética facial (abre no Instagram)"><img src="img/ig-6.webp" alt="" loading="lazy" draggable="false"></a></li>
+    </ul>
+  </div>
   <p class="lbl rv" style="--d:8">Mais de 80 avaliações</p>
   <div class="dep rv" style="--d:8" aria-label="Depoimentos de pacientes">
     <ul class="dtrack" id="dtrack">
@@ -159,10 +187,13 @@ p,li,blockquote,h1,h2,h3,h4,figcaption,summary{text-wrap:pretty}h1,h2,h3{text-wr
     <ul class="ttrack" id="ttrack">
       <li><img src="img/tec-ultrassom.webp" alt="" loading="lazy" decoding="async"><span class="tg">Tecnologia</span><b>Ultrassom microfocado</b></li>
       <li><img src="img/camada-11.webp" alt="" loading="lazy" decoding="async"><span class="tg">Laser</span><b>Laser de CO2</b></li>
-      <li><img src="img/camada-7.webp" alt="" loading="lazy" decoding="async"><span class="tg">Laser</span><b>Fotona</b></li>
+      <li><img src="img/franco-fotona-720.webp" alt="" loading="lazy" decoding="async" style="object-position:50% 30%"><span class="tg">Laser</span><b>Fotona</b></li>
       <li><img src="img/tec-pico.webp" alt="" loading="lazy" decoding="async"><span class="tg">Laser</span><b>Laser de picossegundos</b></li>
       <li><img src="img/tec-microagulhamento.webp" alt="" loading="lazy" decoding="async"><span class="tg">Protocolo</span><b>Microagulhamento</b></li>
       <li><img src="img/tec-mesojet.webp" alt="" loading="lazy" decoding="async"><span class="tg">Tecnologia</span><b>MesoJet Gun</b></li>
+      <li><img src="img/silk.webp" alt="" loading="lazy" decoding="async"><span class="tg">Tecnologia</span><b>Volnewmer</b></li>
+      <li><img src="img/silk.webp" alt="" loading="lazy" decoding="async"><span class="tg">Tecnologia</span><b>Legacy</b></li>
+      <li><img src="img/silk.webp" alt="" loading="lazy" decoding="async"><span class="tg">Tecnologia</span><b>CM Slim</b></li>
       <li><img src="img/dropper.webp" alt="" loading="lazy" decoding="async"><span class="tg">Protocolo</span><b>Peelings</b></li>
       <li><img src="img/camada-8.webp" alt="" loading="lazy" decoding="async"><span class="tg">Injetável</span><b>Toxina botulínica</b></li>
       <li><img src="img/camada-9.webp" alt="" loading="lazy" decoding="async"><span class="tg">Injetável</span><b>Preenchimento</b></li>
@@ -214,13 +245,15 @@ document.querySelectorAll(sel).forEach(fix)})();
     const orig = [...track.children], N = orig.length;
     [0,1].forEach(() => orig.forEach(el => { const c = el.cloneNode(true); c.setAttribute('aria-hidden','true'); track.appendChild(c); }));
     const all = [...track.children], step = () => all[1].offsetLeft - all[0].offsetLeft, setW = () => step() * N;
-    let pos = 0, hold = false, hover = false, last = performance.now(), sx = 0, sp = 0;
+    let pos = 0, hold = false, hover = false, last = performance.now(), sx = 0, sp = 0, moved = false;
+    track.querySelectorAll('[aria-hidden="true"] a').forEach(a => a.tabIndex = -1);
+    track.addEventListener('click', e => { if (moved) { e.preventDefault(); e.stopPropagation(); moved = false; } }, true);
     const wrap = () => { const w = setW(); while (pos >= 2 * w) pos -= w; while (pos < w) pos += w; };
     const apply = () => { wrap(); track.scrollLeft = pos; };
     track.addEventListener('mouseenter', () => hover = true);
     track.addEventListener('mouseleave', () => hover = false);
-    track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; hold = true; sx = e.clientX; sp = pos; track.classList.add('drag'); });
-    addEventListener('pointermove', e => { if (hold && e.pointerType === 'mouse') { pos = sp - (e.clientX - sx); apply(); } });
+    track.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') return; hold = true; moved = false; sx = e.clientX; sp = pos; track.classList.add('drag'); });
+    addEventListener('pointermove', e => { if (hold && e.pointerType === 'mouse') { if (Math.abs(e.clientX - sx) > 5) moved = true; pos = sp - (e.clientX - sx); apply(); } });
     addEventListener('pointerup', () => { hold = false; track.classList.remove('drag'); });
     track.addEventListener('touchstart', () => hold = true, {passive:true});
     track.addEventListener('touchend', () => setTimeout(() => { pos = track.scrollLeft; hold = false; }, 900), {passive:true});
@@ -231,6 +264,8 @@ document.querySelectorAll(sel).forEach(fix)})();
   };
   loop('dtrack', 22);
   loop('ttrack', 26);
+  loop('ptrack', 18);
+  loop('itrack', 22);
 }
 </script>
 </body>
