@@ -310,9 +310,9 @@ nav.menu a:hover{background-size:100% 1px}
 .state .bgimg{position:absolute;inset:0;overflow:hidden}
 .state .bgimg img{width:100%;height:116%;object-fit:cover;object-position:50% 70%}
 .state::after{content:"";position:absolute;inset:0;background:linear-gradient(rgba(42,26,19,.35),rgba(42,26,19,.78))}
-.state .tones{position:absolute;inset:0;display:grid;grid-template-columns:repeat(6,1fr)}
-.state .tones i{background:var(--t)}
-@media(max-width:700px){.state .tones{grid-template-columns:1fr;grid-template-rows:repeat(6,1fr)}}
+.state:has(.tones)::after{background:radial-gradient(ellipse 70% 55% at 50% 50%,rgba(42,26,19,.5),rgba(42,26,19,0) 100%)}
+.state .tones{position:absolute;inset:0;background:linear-gradient(90deg,#F6E3D3,#EBC9A8,#D9A87C,#B97F55,#8A5434,#5A3322);background:linear-gradient(in oklab 90deg,#F6E3D3,#EBC9A8,#D9A87C,#B97F55,#8A5434,#5A3322)}
+@media(max-width:700px){.state .tones{background:linear-gradient(180deg,#F6E3D3,#EBC9A8,#D9A87C,#B97F55,#8A5434,#5A3322);background:linear-gradient(in oklab 180deg,#F6E3D3,#EBC9A8,#D9A87C,#B97F55,#8A5434,#5A3322)}}
 .state .in1{position:relative;z-index:1;padding:80px 24px}
 .state h2{font-size:clamp(46px,10vw,120px);line-height:.95}
 .state p{margin:26px auto 0;color:#E6DACE;max-width:44ch}
@@ -786,7 +786,7 @@ details.card p{margin-top:16px!important}
 </section>
 
 <section class="state" aria-label="Para todas as peles">
-  <div class="tones" aria-hidden="true"><i style="--t:#F6E3D3"></i><i style="--t:#EBC9A8"></i><i style="--t:#D9A87C"></i><i style="--t:#B97F55"></i><i style="--t:#8A5434"></i><i style="--t:#5A3322"></i></div>
+  <div class="tones" aria-hidden="true"></div>
   <div class="in1">
     <h2 class="rv">Para todas <em>as Peles.</em></h2>
     <p class="rv" style="--d:2">Cada tom de pele é único. O cuidado respeita a diversidade e a singularidade de cada paciente.</p>
