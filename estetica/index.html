@@ -509,6 +509,28 @@ html.js .rv.in{opacity:1;transform:none}
   gn.addEventListener('click', () => gr.scrollBy({left: stepW(), behavior: 'smooth'}));
   gr.addEventListener('scroll', upd, {passive:true}); addEventListener('resize', upd); upd();
 
+  /* Autoplay da linha de tratamentos: avança sozinho, volta ao início no fim, pausa ao interagir */
+  {
+    const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
+    let timer = null, paused = false, seen = false;
+    const tick = () => {
+      if (paused || !seen || reduce) return;
+      if (gr.scrollLeft + gr.clientWidth >= gr.scrollWidth - 4) gr.scrollTo({left: 0, behavior: 'smooth'});
+      else gr.scrollBy({left: stepW(), behavior: 'smooth'});
+    };
+    const start = () => { clearInterval(timer); timer = setInterval(tick, 3200); };
+    const hold = () => { paused = true; };
+    const free = () => { paused = false; start(); };
+    gr.addEventListener('mouseenter', hold); gr.addEventListener('mouseleave', free);
+    gr.addEventListener('touchstart', hold, {passive:true});
+    gr.addEventListener('touchend', () => setTimeout(free, 4000), {passive:true});
+    gr.addEventListener('focusin', hold); gr.addEventListener('focusout', free);
+    [gp, gn].forEach(btn => btn.addEventListener('click', start));
+    document.querySelectorAll('.tabs button').forEach(t => t.addEventListener('click', start));
+    new IntersectionObserver(e => { seen = e[0].isIntersecting; }, {threshold: .25}).observe(gr);
+    start();
+  }
+
   /* Popup de cidade */
   const modal = $('modal'), mopts = $('mopts'); let last = null;
   const wa = (c, m) => 'https://wa.me/' + CIDADES[c].whats + '?text=' + encodeURIComponent(m.replace('{cidade}', CIDADES[c].nome));
